@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Core Palette extracted from Figma Design */
+  --navy-900: #132A3E;
+  --navy-800: #1B3954;
+  --navy-700: #254B6E;
+  --teal-700: #0B6B73;
+  --teal-600: #0E7C86;
+  --teal-500: #1496A1;
+  --teal-100: #E3F3F1;
+  --teal-50: #F0F9F8;
+
+  /* Surfaces & Neutrals */
+  --bg-canvas: #F5F7F9;
+  --bg-surface: #FFFFFF;
+  --bg-muted: #EEF2F6;
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  /* Typography */
+  --text-primary: #132A3E;
+  --text-secondary: #52657A;
+  --text-muted: #7C8FA3;
+  --text-inverse: #FFFFFF;
+
+  /* Accents & Status */
+  --purple-badge: #6D5BD0;
+  --purple-bg: #EFEAFE;
+  --blue-badge: #1D63B8;
+  --blue-bg: #E8F1FC;
+  --green-badge: #15803D;
+  --green-bg: #DCFCE7;
+  --amber-badge: #B45309;
+  --amber-bg: #FEF3C7;
+  --red-badge: #B91C1C;
+  --red-bg: #FEE2E2;
+
+  /* Layout & Radii */
+  --sidebar-width: 248px;
+  --topbar-height: 68px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(19, 42, 62, 0.04);
+  --shadow-sm: 0 2px 8px rgba(19, 42, 62, 0.05);
+  --shadow-md: 0 8px 24px rgba(19, 42, 62, 0.07);
+
+  /* Font Scale */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --base-font-size: 15px;
+}
+
+html {
+  font-size: 15px;
+}
+
+html[data-font-size="small"] {
+  font-size: 13.5px;
+  --base-font-size: 13.5px;
+}
+
+html[data-font-size="medium"] {
+  font-size: 15px;
+  --base-font-size: 15px;
+}
+
+html[data-font-size="large"] {
+  font-size: 17px;
+  --base-font-size: 17px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 1rem;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
